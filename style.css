@@ -1,0 +1,55 @@
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgb(217, 183, 96), rgb(113, 191, 201));
+}
+
+.box {
+  background: rgb(255, 255, 255);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.box h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.box input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.box input:focus {
+  border-color: rgb(217, 183, 96);
+}
+
+.box p {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.box a {
+  color: rgb(217, 183, 96);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.box a:hover {
+  color: rgb(113, 191, 201);
+}
